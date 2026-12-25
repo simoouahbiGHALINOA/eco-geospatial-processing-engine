@@ -1,5 +1,5 @@
 {
-  "name": "eco-geospatial-processing-engine",
+  "name": "@eco/geospatial-processing-engine",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
